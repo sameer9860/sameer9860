@@ -91,7 +91,7 @@
 ## ⚡Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameer9860&theme=tokyo-night&hide_border=true&v=2" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sameer9860&theme=tokyo-night&hide_border=true&v=3" />
 </p>
 
 <p align="center">
